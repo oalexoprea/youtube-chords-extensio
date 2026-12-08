@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube Chords AI — Clasic & Roman",
+    "description": "Numele extensiei"
+  },
+  "extShortName": {
+    "message": "YouTube Chords AI",
+    "description": "Titlul din bara de instrumente"
+  },
+  "extDescription": {
+    "message": "Detectează acordurile live din videoclipurile YouTube local, cu alegere între notație Clasică (C, Am) și Romană (I, vi).",
+    "description": "Descrierea extensiei (maxim 132 caractere)"
+  }
+}

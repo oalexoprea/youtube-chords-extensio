@@ -1,0 +1,15 @@
+{
+  "name": "youtube-chords-extension",
+  "version": "1.1.0",
+  "description": "Chrome extension (MV3) for real-time YouTube chord detection with Classic and Roman numeral notation",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

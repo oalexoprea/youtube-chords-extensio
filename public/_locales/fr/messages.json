@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube Chords AI — Classique & Romain",
+    "description": "Nom de l'extension"
+  },
+  "extShortName": {
+    "message": "YouTube Chords AI",
+    "description": "Titre dans la barre d'outils"
+  },
+  "extDescription": {
+    "message": "Détecte les accords en direct sur YouTube localement, avec bascule entre notation Classique (C, Am) et Romaine (I, vi).",
+    "description": "Description de l'extension (max 132 caractères)"
+  }
+}

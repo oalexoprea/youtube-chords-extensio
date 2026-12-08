@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube Chords AI — Classic & Roman",
+    "description": "Extension display name"
+  },
+  "extShortName": {
+    "message": "YouTube Chords AI",
+    "description": "Extension toolbar title"
+  },
+  "extDescription": {
+    "message": "Detect live chords on YouTube videos locally with instant switching between Classic (C, Am) and Roman numeral (I, vi) notation.",
+    "description": "Extension description (max 132 chars)"
+  }
+}

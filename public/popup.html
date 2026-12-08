@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Chords AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="head">
+        <img src="icons/icon-48.png" alt="Logo" />
+        <div>
+          <h1 id="txt-title">YouTube Chords AI</h1>
+          <p id="txt-subtitle">Live audio chord &amp; key detector</p>
+        </div>
+        <label class="switch" id="lbl-enable-switch" title="Enable/Disable on YouTube">
+          <input type="checkbox" id="chk-enabled" checked />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <div class="lang-bar">
+        <span id="txt-lang-label">Language</span>
+        <select id="sel-lang" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ro">Română</option>
+          <option value="fr">Français</option>
+        </select>
+      </div>
+
+      <section class="card notation-card">
+        <h2 id="txt-notation-heading">Chord notation</h2>
+        <div class="seg-control">
+          <button type="button" id="btn-not-classic" class="seg-btn active">Classic (C, Am, F)</button>
+          <button type="button" id="btn-not-roman" class="seg-btn">Roman (I, vi, IV)</button>
+        </div>
+        <label class="row" id="row-classic-style">
+          <span id="txt-classic-style">Classic labels</span>
+          <select id="sel-classic-style">
+            <option value="letter" id="opt-classic-letter">Letters (C, D, E)</option>
+            <option value="solfege" id="opt-classic-solfege">Solfège (Do, Re, Mi)</option>
+          </select>
+        </label>
+        <label class="row">
+          <span id="txt-show-secondary">Show alternate notation underneath</span>
+          <input type="checkbox" id="chk-secondary" checked />
+        </label>
+        <label class="row">
+          <span id="txt-key-label">Roman key reference</span>
+          <select id="sel-key-lock"></select>
+        </label>
+      </section>
+
+      <section class="card pitch-card">
+        <div class="card-head">
+          <h2 id="txt-pitch-heading">Audio key / transpose</h2>
+          <button type="button" id="btn-pitch-reset" class="btn-sm">0 (Orig)</button>
+        </div>
+        <div class="row">
+          <span id="txt-pitch-shift-label">Semitones</span>
+          <div class="stepper">
+            <button type="button" id="btn-pitch-minus" class="step-btn">–</button>
+            <span id="val-pitch-shift" class="step-val">0 st</span>
+            <button type="button" id="btn-pitch-plus" class="step-btn">+</button>
+          </div>
+        </div>
+        <label class="row">
+          <span id="txt-pitch-target-key">Target key</span>
+          <select id="sel-target-key"></select>
+        </label>
+      </section>
+
+      <section class="card" id="live-card">
+        <div class="card-head">
+          <h2 id="txt-live-heading">Current chord (active tab)</h2>
+          <button id="btn-reset" class="btn-sm">Reset</button>
+        </div>
+        <div id="video-title" class="muted">Open and play a video on youtube.com</div>
+        <div id="live-chord-box" class="live-chord hidden">
+          <div>
+            <div id="live-primary" class="live-primary">–</div>
+            <div id="live-secondary" class="live-secondary"></div>
+          </div>
+          <div class="live-meta">
+            <span id="live-key-badge" class="key-badge"></span>
+            <span id="live-conf" class="muted"></span>
+          </div>
+        </div>
+        <div id="prog-label" class="muted hidden">Recent progression</div>
+        <div id="prog-chips" class="prog-chips"></div>
+        <div class="export-row">
+          <button id="btn-export-txt" class="btn-sm" disabled>Export TXT</button>
+          <button id="btn-export-csv" class="btn-sm" disabled>Export CSV</button>
+          <button id="btn-export-json" class="btn-sm" disabled>Export JSON</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 id="txt-settings-heading">Detection settings</h2>
+        <label class="row">
+          <span id="txt-show-hud">Show HUD on YouTube player</span>
+          <input type="checkbox" id="chk-hud" checked />
+        </label>
+        <label class="row">
+          <span id="txt-show-chroma">Show 12-note chroma meter</span>
+          <input type="checkbox" id="chk-chroma" checked />
+        </label>
+        <label class="row">
+          <span id="txt-include-ext">Detect 7th &amp; sus4 chords</span>
+          <input type="checkbox" id="chk-ext" checked />
+        </label>
+        <label class="row">
+          <span id="txt-smoothing">Transition smoothing</span>
+          <select id="sel-smoothing">
+            <option value="fast" id="opt-smooth-fast">Fast (Responsive)</option>
+            <option value="balanced" id="opt-smooth-balanced" selected>Balanced</option>
+            <option value="smooth" id="opt-smooth-slow">Smooth (Stable)</option>
+          </select>
+        </label>
+      </section>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
